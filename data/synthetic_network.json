@@ -1,0 +1,37 @@
+{
+  "nodes": [
+    {"id": "N1", "name": "Central Hub Mumbai", "capacity": 15},
+    {"id": "N2", "name": "Delhi Junction", "capacity": 12},
+    {"id": "N3", "name": "Bengaluru Terminal", "capacity": 10},
+    {"id": "N4", "name": "Chennai Port", "capacity": 8},
+    {"id": "N5", "name": "Kolkata Yard", "capacity": 9},
+    {"id": "N6", "name": "Ahmedabad Freight", "capacity": 7},
+    {"id": "N7", "name": "Hyderabad Hub", "capacity": 8},
+    {"id": "N8", "name": "Pune Logistic Park", "capacity": 6},
+    {"id": "N9", "name": "Jaipur Distribution", "capacity": 5},
+    {"id": "N10", "name": "Lucknow Terminal", "capacity": 6},
+    {"id": "N11", "name": "Guwahati Gateway", "capacity": 4},
+    {"id": "N12", "name": "Bhopal Crossing", "capacity": 5}
+  ],
+  "routes": [
+    {"id": "R1", "from_node": "N1", "to_node": "N2", "base_travel_time": 8.0, "capacity": 5},
+    {"id": "R2", "from_node": "N1", "to_node": "N3", "base_travel_time": 12.0, "capacity": 4},
+    {"id": "R3", "from_node": "N1", "to_node": "N4", "base_travel_time": 14.0, "capacity": 3},
+    {"id": "R4", "from_node": "N2", "to_node": "N5", "base_travel_time": 10.0, "capacity": 4},
+    {"id": "R5", "from_node": "N3", "to_node": "N4", "base_travel_time": 5.0, "capacity": 3},
+    {"id": "R6", "from_node": "N3", "to_node": "N7", "base_travel_time": 6.0, "capacity": 4},
+    {"id": "R7", "from_node": "N4", "to_node": "N9", "base_travel_time": 8.0, "capacity": 3},
+    {"id": "R8", "from_node": "N2", "to_node": "N6", "base_travel_time": 7.0, "capacity": 3},
+    {"id": "R9", "from_node": "N5", "to_node": "N11", "base_travel_time": 18.0, "capacity": 2},
+    {"id": "R10", "from_node": "N7", "to_node": "N8", "base_travel_time": 4.0, "capacity": 3},
+    {"id": "R11", "from_node": "N6", "to_node": "N9", "base_travel_time": 6.0, "capacity": 3},
+    {"id": "R12", "from_node": "N2", "to_node": "N12", "base_travel_time": 5.0, "capacity": 3},
+    {"id": "R13", "from_node": "N12", "to_node": "N10", "base_travel_time": 7.0, "capacity": 3},
+    {"id": "R14", "from_node": "N1", "to_node": "N8", "base_travel_time": 3.0, "capacity": 4}
+  ],
+  "initial_occupancy": {
+    "R1": 2, "R2": 1, "R3": 2, "R4": 3, "R5": 1,
+    "R6": 2, "R7": 1, "R8": 2, "R9": 1, "R10": 1,
+    "R11": 2, "R12": 1, "R13": 1, "R14": 3
+  }
+}
